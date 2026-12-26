@@ -1,0 +1,12 @@
+notebook
+earthengine-api
+geemap
+pandas
+odfpy
+numpy
+scikit-learn
+matplotlib
+seaborn
+kennard-stone
+rasterio
+requests
